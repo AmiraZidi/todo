@@ -1,5 +1,5 @@
 const express = require("express");
-const Project = require("../models/project");
+const Project = require("../models/Project");
 const projectRouter = express.Router();
 const isAuth = require("../middleware/passport");
 const transporter = require("../config/email");
